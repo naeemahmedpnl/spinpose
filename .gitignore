@@ -1,0 +1,12 @@
+venv/
+demo_data/annotations/
+demo_data/images/coco_val/
+demo_data/videos/*.mp4
+demo_data/dataset_manifest.json
+__pycache__/
+*.pyc
+.DS_Store
+.matplotlib/
+output/results/
+*.onnx
+.env

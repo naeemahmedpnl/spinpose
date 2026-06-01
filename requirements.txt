@@ -1,0 +1,27 @@
+# Core ML / vision
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+Pillow>=10.0.0
+
+# SpinePose (pip package — ONNX inference)
+spinepose>=1.0.0
+
+# Optional: Intel RealSense depth camera
+# pyrealsense2  # Install separately if D435i connected: pip install pyrealsense2
+
+# Demo fallback (optional — SpinePose is primary)
+# mediapipe>=0.10.0
+
+# REST API
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+
+# Reports
+jinja2>=3.1.0
+
+# Streamlit UI
+streamlit>=1.32.0
