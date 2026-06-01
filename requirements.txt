@@ -1,7 +1,7 @@
 # Core ML / vision
 torch>=2.0.0
 torchvision>=0.15.0
-opencv-python>=4.8.0
+opencv-python-headless>=4.8.0
 numpy>=1.24.0
 matplotlib>=3.7.0
 Pillow>=10.0.0
@@ -15,7 +15,7 @@ spinepose>=1.0.0
 # Demo fallback (optional — SpinePose is primary)
 # mediapipe>=0.10.0
 
-# REST API
+# REST API (local only — not needed for Streamlit Cloud)
 fastapi>=0.110.0
 uvicorn[standard]>=0.27.0
 python-multipart>=0.0.9

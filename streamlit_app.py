@@ -379,6 +379,12 @@ def render_live_video_demo(profile: dict | None = None):
         "background every few seconds — video stays fluid.</div>",
         unsafe_allow_html=True,
     )
+    st.markdown(
+        '<div class="warn-box">☁️ Real-time webcam streaming works only when running '
+        "<b>locally</b>. On a hosted server (Streamlit Cloud) there is no camera — use "
+        "<b>Snap Photo</b> or <b>Upload Image/Video</b> instead.</div>",
+        unsafe_allow_html=True,
+    )
 
     view = st.selectbox("View", list(VIEW_MAP.keys()), key="live_vid_view")
     st.session_state.infer_interval = st.slider(
