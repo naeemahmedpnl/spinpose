@@ -4,13 +4,54 @@ MacBook M1 Pro compatible demo for **SpinePose v2** posture analysis.
 
 ## Quick Start
 
+### Option A — One-command setup (macOS)
+
 ```bash
 cd spinpose-demo
 chmod +x setup.sh
 ./setup.sh
 source venv/bin/activate
-python main.py live
+streamlit run streamlit_app.py
 ```
+
+### Option B — Manual setup (any OS)
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/naeemahmedpnl/spinpose.git
+cd spinpose
+
+# 2. Create & activate a virtual environment
+python3 -m venv venv
+source venv/bin/activate        # Windows: venv\Scripts\activate
+
+# 3. Install dependencies
+pip install --upgrade pip
+pip install -r requirements.txt
+
+# 4. Run the Streamlit web app (opens in browser)
+streamlit run streamlit_app.py
+```
+
+The app opens automatically at **http://localhost:8501**.
+
+## Run the App
+
+```bash
+# Streamlit web UI (recommended — browser, upload/snap/live)
+streamlit run streamlit_app.py
+
+# Streamlit on a custom port
+streamlit run streamlit_app.py --server.port 8502
+
+# Live camera demo via CLI (SPACE = capture, Q = quit)
+python main.py live
+
+# REST API on http://127.0.0.1:8000
+python main.py api
+```
+
+> First run downloads the SpinePose v2 models (~once), so it may take a few minutes.
 
 ## What Works on MacBook (RGB Only)
 
@@ -62,7 +103,7 @@ spinpose-demo/
     └── images/              # Add test photos here
 ```
 
-## Commands
+## All CLI Commands
 
 ```bash
 # Live camera demo (SPACE = capture, Q = quit)
@@ -77,9 +118,16 @@ python main.py image demo_data/images/front_test.jpg --view front
 # REST API on http://127.0.0.1:8000
 python main.py api
 
-# Streamlit UI (browser)
+# Streamlit web UI (browser)
 streamlit run streamlit_app.py
 ```
+
+## Deploy on Streamlit Cloud
+
+1. Push the repo to GitHub (already done).
+2. Go to **https://share.streamlit.io** and sign in with GitHub.
+3. **Create app** → Repository: `naeemahmedpnl/spinpose`, Branch: `main`, Main file: `streamlit_app.py`.
+4. **Deploy**. (Live webcam works only locally; on the cloud use *Snap Photo* / *Upload*.)
 
 ## API Endpoints
 
