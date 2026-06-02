@@ -57,26 +57,19 @@ python main.py api
 
 | Metric | Status |
 |--------|--------|
-| Forward Head Posture | ✅ |
-| Shoulder Height Asymmetry | ✅ |
-| Spine Drift | ✅ |
-| Pelvic Obliquity | ✅ |
-| HKA Angle | ✅ |
-| Knee Flexion (approx) | ✅ |
-| Jaw Deviation | ✅ |
-| Scapula Asymmetry | ✅ |
-| 3D Reconstruction | ❌ needs depth |
-| Kyphosis / Lordosis | ❌ needs depth |
-| Vertebral Rotation | ❌ needs depth |
-| Adams Rib Hump | ❌ needs depth |
+| Forward Head Posture |
+| Shoulder Height Asymmetry |
+| Spine Drift |
+| Pelvic Obliquity  |
+| HKA Angle  |
+| Knee Flexion (approx)  |
+| Jaw Deviation |  |
+| Scapula Asymmetry |  |
+| 3D Reconstruction |  needs depth |
+| Kyphosis / Lordosis |  needs depth |
+| Vertebral Rotation |  needs depth |
+| Adams Rib Hump |  needs depth |
 
-## Hardware
-
-| Component | MacBook M1 | Full Demo |
-|-----------|------------|-----------|
-| RGB Camera | ✅ Built-in | ✅ |
-| Depth Sensor | ❌ | Intel RealSense D435i (~$200) |
-| GPU | ✅ Apple MPS | ✅ |
 
 ## Project Structure
 
