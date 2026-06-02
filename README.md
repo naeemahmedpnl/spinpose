@@ -2,18 +2,6 @@
 
 ## Quick Start
 
-### Option A — One-command setup 
-
-```bash
-cd spinpose-demo
-chmod +x setup.sh
-./setup.sh
-source venv/bin/activate
-streamlit run streamlit_app.py
-```
-
-### Option B — Manual setup (any OS)
-
 ```bash
 # 1. Clone the repo
 git clone https://github.com/naeemahmedpnl/spinpose.git
