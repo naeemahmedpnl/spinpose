@@ -4,7 +4,7 @@ MacBook M1 Pro compatible demo for **SpinePose v2** posture analysis.
 
 ## Quick Start
 
-### Option A — One-command setup (macOS)
+### Option A — One-command setup 
 
 ```bash
 cd spinpose-demo
@@ -53,7 +53,7 @@ python main.py api
 
 > First run downloads the SpinePose v2 models (~once), so it may take a few minutes.
 
-## What Works on MacBook (RGB Only)
+## What Works (RGB Only)
 
 | Metric | Status |
 |--------|--------|
@@ -146,7 +146,3 @@ Source: https://github.com/dfki-av/spinepose
 pip install pyrealsense2
 python main.py live  # with depth when connected
 ```
-
----
-
-*SpinePose & YOLO — Phase 1 Demo*
