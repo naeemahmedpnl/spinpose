@@ -1,7 +1,5 @@
 # SpinePose Client Demo
 
-MacBook M1 Pro compatible demo for **SpinePose v2** posture analysis.
-
 ## Quick Start
 
 ### Option A — One-command setup 
@@ -115,13 +113,6 @@ python main.py api
 streamlit run streamlit_app.py
 ```
 
-## Deploy on Streamlit Cloud
-
-1. Push the repo to GitHub (already done).
-2. Go to **https://share.streamlit.io** and sign in with GitHub.
-3. **Create app** → Repository: `naeemahmedpnl/spinpose`, Branch: `main`, Main file: `streamlit_app.py`.
-4. **Deploy**. (Live webcam works only locally; on the cloud use *Snap Photo* / *Upload*.)
-
 ## API Endpoints
 
 - `GET /health` — backend + device info
@@ -135,12 +126,7 @@ Client must confirm academic/non-commercial access before production use.
 
 Source: https://github.com/dfki-av/spinepose
 
-## Phase 1 Recommendation
 
-1. **Demo now:** MacBook camera + test photos → validate 2D metrics with client
-2. **Phase 2:** Buy Intel RealSense D435i when client approves → enable full 3D metrics
-
-## Optional: RealSense Setup
 
 ```bash
 pip install pyrealsense2
